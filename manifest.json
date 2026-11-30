@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Amazon Exact Keyword Filter",
+  "version": "1.0.0",
+  "description": "Скрывает товары Amazon, в названиях которых отсутствуют ключевые слова поискового запроса.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://www.amazon.com/*", "https://www.amazon.de/*", "https://www.amazon.co.uk/*",
+    "https://www.amazon.ca/*", "https://www.amazon.com.au/*", "https://www.amazon.fr/*",
+    "https://www.amazon.it/*", "https://www.amazon.es/*", "https://www.amazon.nl/*",
+    "https://www.amazon.at/*", "https://www.amazon.co.jp/*", "https://www.amazon.in/*",
+    "https://www.amazon.com.mx/*", "https://www.amazon.com.br/*", "https://www.amazon.sg/*",
+    "https://www.amazon.se/*", "https://www.amazon.pl/*", "https://www.amazon.ae/*",
+    "https://www.amazon.sa/*", "https://www.amazon.com.tr/*", "https://www.amazon.eg/*"
+  ],
+  "content_scripts": [{
+    "matches": [
+      "https://www.amazon.com/s*", "https://www.amazon.de/s*", "https://www.amazon.co.uk/s*",
+      "https://www.amazon.ca/s*", "https://www.amazon.com.au/s*", "https://www.amazon.fr/s*",
+      "https://www.amazon.it/s*", "https://www.amazon.es/s*", "https://www.amazon.nl/s*",
+      "https://www.amazon.at/s*", "https://www.amazon.co.jp/s*", "https://www.amazon.in/s*",
+      "https://www.amazon.com.mx/s*", "https://www.amazon.com.br/s*", "https://www.amazon.sg/s*",
+      "https://www.amazon.se/s*", "https://www.amazon.pl/s*", "https://www.amazon.ae/s*",
+      "https://www.amazon.sa/s*", "https://www.amazon.com.tr/s*", "https://www.amazon.eg/s*"
+    ],
+    "js": ["content.js"],
+    "css": ["content.css"],
+    "run_at": "document_idle"
+  }],
+  "action": { "default_popup": "popup.html", "default_title": "Amazon Keyword Filter" }
+}

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amazon Keyword Filter</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <h1>Amazon Keyword Filter</h1>
+    <label class="toggle"><input id="enabled" type="checkbox"><span>Включить фильтрацию</span></label>
+    <fieldset>
+      <legend>Правило совпадения</legend>
+      <label><input type="radio" name="mode" value="all"> Все ключевые слова (строго)</label>
+      <label><input type="radio" name="mode" value="any"> Хотя бы одно ключевое слово</label>
+    </fieldset>
+    <p class="hint">По умолчанию товар остаётся в выдаче, только если все значимые слова запроса найдены в названии. Изменения применяются сразу.</p>
+    <div id="saved" aria-live="polite"></div>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

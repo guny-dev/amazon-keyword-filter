@@ -1,0 +1,9 @@
+* { box-sizing: border-box; }
+body { width: 290px; margin: 0; padding: 16px; color: #222; font: 13px/1.45 Arial, sans-serif; }
+h1 { margin: 0 0 15px; font-size: 17px; }
+.toggle { display: flex; align-items: center; gap: 8px; margin-bottom: 15px; font-weight: 600; }
+fieldset { margin: 0; padding: 10px; border: 1px solid #ddd; border-radius: 6px; }
+legend { padding: 0 4px; font-weight: 600; }
+fieldset label { display: block; margin: 6px 0; }
+.hint { color: #666; font-size: 12px; }
+#saved { min-height: 16px; color: #16733b; font-size: 12px; }
