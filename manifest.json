@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Amazon Exact Keyword Filter",
-  "version": "1.0.0",
-  "description": "Скрывает товары Amazon, в названиях которых отсутствуют ключевые слова поискового запроса.",
+  "version": "1.1.0",
+  "description": "Hides Amazon search results that do not contain every keyword from the search query.",
   "permissions": ["storage"],
   "host_permissions": [
     "https://www.amazon.com/*", "https://www.amazon.de/*", "https://www.amazon.co.uk/*",

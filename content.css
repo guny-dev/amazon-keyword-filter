@@ -1,7 +1,8 @@
-.akf-hidden { display: none !important; }
+ .akf-hidden { display: none !important; }
 #akf-status {
   position: fixed; right: 12px; bottom: 12px; z-index: 2147483647;
-  padding: 7px 11px; border-radius: 6px; background: #232f3e; color: #fff;
+  padding: 7px 11px; border: 0; border-radius: 6px;
+  background: #232f3e; color: #fff; cursor: pointer;
   font: 12px/1.4 Arial, sans-serif; box-shadow: 0 2px 8px #0003;
-  pointer-events: none;
 }
+#akf-status:disabled { cursor: default; opacity: .9; }

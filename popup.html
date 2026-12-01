@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,13 +9,13 @@
 <body>
   <main>
     <h1>Amazon Keyword Filter</h1>
-    <label class="toggle"><input id="enabled" type="checkbox"><span>Включить фильтрацию</span></label>
+    <label class="toggle"><input id="enabled" type="checkbox"><span>Enable filtering</span></label>
     <fieldset>
-      <legend>Правило совпадения</legend>
-      <label><input type="radio" name="mode" value="all"> Все ключевые слова (строго)</label>
-      <label><input type="radio" name="mode" value="any"> Хотя бы одно ключевое слово</label>
+      <legend>Matching mode</legend>
+      <label><input type="radio" name="mode" value="standard"> Standard — each keyword may match part of a word</label>
+      <label><input type="radio" name="mode" value="strict"> Strict — each keyword must match a whole word</label>
     </fieldset>
-    <p class="hint">По умолчанию товар остаётся в выдаче, только если все значимые слова запроса найдены в названии. Изменения применяются сразу.</p>
+    <p class="hint">A product stays visible only when every keyword from your search is found in its brand or product title. Punctuation is treated as a separator. Changes apply immediately.</p>
     <div id="saved" aria-live="polite"></div>
   </main>
   <script src="popup.js"></script>
